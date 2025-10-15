@@ -43,7 +43,7 @@ Built with **Python, Flask, Whisper, Google Gemini API**, and **FFmpeg**, this s
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/vittavivek/Meeting-summarizer.git
+git clone https://github.com/vittavivek/Meeting_Summarizer.git
 cd Meeting-Summarizer
 ```
 
